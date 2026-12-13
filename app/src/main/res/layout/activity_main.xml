@@ -48,8 +48,8 @@
                 android:layout_marginStart="14dp"
                 android:layout_marginTop="268dp"
                 android:orientation="vertical"
-                android:pivotX="0dp"
-                android:pivotY="0dp"
+                android:pivotX="0"
+                android:pivotY="0"
                 android:rotation="270">
 
                 <TextView
